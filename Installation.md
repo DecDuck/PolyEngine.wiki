@@ -12,8 +12,9 @@ Clone this repository and navigate to the folder. Then, run:
 
 ## Step 3: Setup environment and run
 From the output of `yarn build`, Nuxt 3 should give you a command to run the server. This needs to be run, with the relevant configuration environment variables. 
-| `SESSION` (required)  | A session secret, at least 32 characters long and can't be shared with anyone.                           |
+| Environment Var Name  | Description                                                                                              |
 |-----------------------|----------------------------------------------------------------------------------------------------------|
+| `SESSION` (required)  | A session secret, at least 32 characters long and can't be shared with anyone.                           |
 | `MONGODB` (required)  | MongoDB connection URI, with the database name (`mongodb://[host]:[port]/[database]`)                    |
 | `SELF_URL` (required) | The externally accessible endpoint for this server. Must be accessible both by the server and clients.   |
 | `S3_ENDPOINT`         | S3 endpoint to connect to, for the storage of resource packs. Defaults to `http://127.0.0.1:9000`        |
